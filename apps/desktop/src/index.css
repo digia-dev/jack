@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+/* ============================================================
+   JACK Design System — Apple HIG Dark Mode
+   Based on docs/JACK_DESIGN.md v2.1
+   ============================================================ */
+
+/* ─── Global Cursor Policy (WAJIB — sesuai RULES.md) ─────── */
+* { cursor: default; }
+button, [role="button"], .clickable { cursor: default; }
+a { cursor: default; }
+a[href^="http"], a[href^="https"] { cursor: pointer; }
+input[type="text"], textarea, input[type="search"] { cursor: text; }
+input[type="range"] { cursor: ew-resize; }
+.resizable-handle { cursor: col-resize; }
+
+/* ─── Font Feature Settings ───────────────────────────────── */
+.tabular-nums { font-feature-settings: "tnum"; }
+
+/* ─── Design Tokens ───────────────────────────────────────── */
+@theme {
+  /* System backgrounds */
+  --color-bg-primary:        #000000;
+  --color-bg-secondary:      #1C1C1E;
+  --color-bg-tertiary:       #2C2C2E;
+  --color-bg-quaternary:     #3A3A3C;
+
+  /* Fills */
+  --color-fill-primary:      rgba(120,120,128,0.36);
+  --color-fill-secondary:    rgba(120,120,128,0.32);
+  --color-fill-tertiary:     rgba(118,118,128,0.24);
+  --color-fill-quaternary:   rgba(118,118,128,0.18);
+
+  /* Separator */
+  --color-separator:         rgba(84,84,88,0.65);
+  --color-separator-opaque:  #38383A;
+
+  /* Accent — Apple Blue */
+  --color-accent:            #0A84FF;
+  --color-accent-hover:      #409CFF;
+  --color-accent-muted:      rgba(10,132,255,0.15);
+
+  /* Status */
+  --color-green:             #30D158;
+  --color-orange:            #FF9F0A;
+  --color-red:               #FF453A;
+  --color-yellow:            #FFD60A;
+  --color-teal:              #5AC8FA;
+  --color-indigo:            #5E5CE6;
+  --color-purple:            #BF5AF2;
+  --color-pink:              #FF375F;
+
+  /* Borders */
+  --color-border:            rgba(84,84,88,0.35);
+  --color-border-strong:     rgba(84,84,88,0.65);
+  --color-border-focus:      #0A84FF;
+
+  /* Label / Text */
+  --color-label-primary:     rgba(255,255,255,1.00);
+  --color-label-secondary:   rgba(235,235,245,0.60);
+  --color-label-tertiary:    rgba(235,235,245,0.30);
+  --color-label-quaternary:  rgba(235,235,245,0.18);
+
+  /* Fonts — Apple SF Pro cross-platform */
+  --font-sans:    -apple-system, "SF Pro Text", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --font-display: "SF Pro Display", "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+  --font-mono:    "SF Mono", "Cascadia Code", "Consolas", monospace;
+}
+
+/* ─── Base Reset ──────────────────────────────────────────── */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-bg-primary);
+  color: var(--color-label-primary);
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 22px;
+  letter-spacing: -0.41px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* ─── Material Layers ─────────────────────────────────────── */
+.material-base {
+  background: rgba(28,28,30,0.95);
+  backdrop-filter: blur(40px) saturate(180%);
+}
+.material-sidebar {
+  background: rgba(44,44,46,0.80);
+  backdrop-filter: blur(20px);
+}
+.material-card {
+  background: rgba(58,58,60,0.60);
+  backdrop-filter: blur(16px);
+}
+.material-popover {
+  background: rgba(72,72,74,0.95);
+  backdrop-filter: blur(40px);
+}
+.material-overlay {
+  background: rgba(0,0,0,0.50);
+  backdrop-filter: blur(8px);
+}
+
+/* ─── Apple Type Scale ────────────────────────────────────── */
+.text-large-title  { font-size: 34px; font-weight: 700; line-height: 41px; letter-spacing: 0.37px; font-family: var(--font-display); }
+.text-title-1      { font-size: 28px; font-weight: 700; line-height: 34px; letter-spacing: 0.36px; font-family: var(--font-display); }
+.text-title-2      { font-size: 22px; font-weight: 700; line-height: 28px; letter-spacing: 0.35px; }
+.text-title-3      { font-size: 20px; font-weight: 600; line-height: 24px; letter-spacing: 0.38px; }
+.text-headline     { font-size: 17px; font-weight: 600; line-height: 22px; letter-spacing: -0.41px; }
+.text-body         { font-size: 17px; font-weight: 400; line-height: 22px; letter-spacing: -0.41px; }
+.text-callout      { font-size: 16px; font-weight: 400; line-height: 21px; letter-spacing: -0.32px; }
+.text-subheadline  { font-size: 15px; font-weight: 400; line-height: 20px; letter-spacing: -0.23px; }
+.text-footnote     { font-size: 13px; font-weight: 400; line-height: 18px; letter-spacing: -0.08px; }
+.text-caption-1    { font-size: 12px; font-weight: 400; line-height: 16px; letter-spacing: 0; }
+.text-caption-2    { font-size: 11px; font-weight: 400; line-height: 13px; letter-spacing: 0.07px; }
+
+/* ─── Utility ─────────────────────────────────────────────── */
+.separator { height: 1px; background: var(--color-separator); }
+.separator-opaque { height: 1px; background: var(--color-separator-opaque); }
+
+/* ─── Spacing System — 4pt Base Grid ─────────────────────── */
+/* Spacing follows 4pt grid: 4, 8, 12, 16, 20, 24, 32, 40, 48, 64px  */
+/* Use Tailwind's p-1(4px) p-2(8px) p-3(12px) p-4(16px) p-5(20px)    */
+/* p-6(24px) p-8(32px) p-10(40px) p-12(48px) p-16(64px) — enforced   */
+
+/* ─── Shadow System — Apple-style depth ─────────────────────*/
+.shadow-sm-apple  { box-shadow: 0 1px 3px rgba(0,0,0,0.40), 0 1px 2px rgba(0,0,0,0.24); }
+.shadow-md-apple  { box-shadow: 0 4px 12px rgba(0,0,0,0.50), 0 2px 4px rgba(0,0,0,0.30); }
+.shadow-lg-apple  { box-shadow: 0 8px 24px rgba(0,0,0,0.60), 0 4px 8px rgba(0,0,0,0.40); }
+.shadow-xl-apple  { box-shadow: 0 16px 48px rgba(0,0,0,0.70), 0 8px 16px rgba(0,0,0,0.50); }
+.shadow-accent    { box-shadow: 0 0 0 3px rgba(10,132,255,0.35); }
+.shadow-danger    { box-shadow: 0 0 0 3px rgba(255,69,58,0.35); }
+
+/* ─── Pro Plan Indicator — Purple ONLY ────────────────────── */
+/* Apple purple (#BF5AF2) is EXCLUSIVELY reserved for Pro plan badges */
+.badge-pro {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(191,90,242,0.18);
+  border: 1px solid rgba(191,90,242,0.40);
+  color: #BF5AF2;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.07px;
+  font-feature-settings: "tnum";
+}
+
+/* ─── Token Balance Display ────────────────────────────────── */
+/* All numeric token/balance values MUST use tabular nums       */
+/* Companion estimate text uses label-tertiary color            */
+.token-balance {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.token-balance__value {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 28px;
+  letter-spacing: 0.35px;
+  font-feature-settings: "tnum";
+  font-family: var(--font-display);
+  color: var(--color-label-primary);
+}
+.token-balance__estimate {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  color: var(--color-label-tertiary);
+  font-feature-settings: "tnum";
+}
+

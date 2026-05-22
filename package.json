@@ -2,7 +2,7 @@
   "name": "jack-monorepo",
   "private": true,
   "version": "1.0.0",
-  "description": "JACK - AI Desktop Productivity Assistant",
+  "description": "JACK - AI Agent",
   "scripts": {
     "dev:backend": "pnpm --filter jack-backend dev",
     "dev:desktop": "pnpm --filter jack-desktop dev",
@@ -16,5 +16,10 @@
     "@commitlint/config-conventional": "^21.0.1",
     "@tauri-apps/cli": "^2.0.0",
     "husky": "^9.1.7"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
   }
 }

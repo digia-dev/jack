@@ -60,13 +60,13 @@
 ### Tasks
 
 * [x] Initialize Tauri app
-* [ ] Configure Rust backend
-* [ ] Configure React frontend
-* [ ] Configure IPC communication
-* [ ] Configure app permissions
-* [ ] Configure window system
-* [ ] Configure tray icon
-* [ ] Configure startup behavior
+* [x] Configure Rust backend
+* [x] Configure React frontend
+* [x] Configure IPC communication
+* [x] Configure app permissions
+* [x] Configure window system
+* [x] Configure tray icon
+* [x] Configure startup behavior
 
 ### Deliverables
 
@@ -79,14 +79,14 @@
 
 ### Tasks
 
-* [ ] Install React
-* [ ] Install TailwindCSS
-* [ ] Install Framer Motion
-* [ ] Install Zustand
-* [ ] Install TanStack Query
-* [ ] Install React Router
-* [ ] Configure folder structure
-* [ ] Setup theme system
+* [x] Install React
+* [x] Install TailwindCSS
+* [x] Install Framer Motion
+* [x] Install Zustand
+* [x] Install TanStack Query
+* [x] Install React Router
+* [x] Configure folder structure
+* [x] Setup theme system
 
 ### Deliverables
 
@@ -101,16 +101,16 @@
 
 ### Tasks
 
-* [ ] Implement dark theme (dark mode ONLY — light mode post-MVP)
-* [ ] Implement Apple blue accent color (#0A84FF) — purple hanya untuk Pro plan indicator
-* [ ] Configure typography system (SF Pro / Segoe UI Variable)
-* [ ] Configure spacing system (4pt base grid)
-* [ ] Configure shadow system
-* [ ] Configure glassmorphism utilities
-* [ ] Create reusable UI variables
-* [ ] **[CRITICAL]** Implement global cursor policy: `cursor: default` untuk semua elemen, `cursor: pointer` HANYA untuk external URL links
-* [ ] Add `font-feature-settings: "tnum"` untuk semua angka / token balance display
-* [ ] Token balance display: tambahkan human-readable estimate ("≈ 1.700 balasan CS")
+* [x] Implement dark theme (dark mode ONLY — light mode post-MVP)
+* [x] Implement Apple blue accent color (#0A84FF) — purple hanya untuk Pro plan indicator
+* [x] Configure typography system (SF Pro / Segoe UI Variable)
+* [x] Configure spacing system (4pt base grid)
+* [x] Configure shadow system
+* [x] Configure glassmorphism utilities
+* [x] Create reusable UI variables
+* [x] **[CRITICAL]** Implement global cursor policy: `cursor: default` untuk semua elemen, `cursor: pointer` HANYA untuk external URL links
+* [x] Add `font-feature-settings: "tnum"` untuk semua angka / token balance display
+* [x] Token balance display: tambahkan human-readable estimate ("≈ 1.700 balasan CS")
 
 ### Deliverables
 
