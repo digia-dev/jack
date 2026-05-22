@@ -6,9 +6,15 @@
   "scripts": {
     "dev:backend": "pnpm --filter jack-backend dev",
     "dev:desktop": "pnpm --filter jack-desktop dev",
-    "build:desktop": "pnpm --filter jack-desktop build"
+    "build:desktop": "pnpm --filter jack-desktop build",
+    "dev:infra": "docker-compose up -d",
+    "stop:infra": "docker-compose down",
+    "prepare": "husky"
   },
   "devDependencies": {
-    "@tauri-apps/cli": "^2.0.0"
+    "@commitlint/cli": "^21.0.1",
+    "@commitlint/config-conventional": "^21.0.1",
+    "@tauri-apps/cli": "^2.0.0",
+    "husky": "^9.1.7"
   }
 }

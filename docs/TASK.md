@@ -40,7 +40,7 @@
 ### Tasks
 
 * [x] Initialize monorepo structure
-* [ ] Setup Git repository
+* [x] Setup Git repository
 * [ ] Configure branch strategy
 * [ ] Configure commit convention
 * [ ] Setup environment variables
