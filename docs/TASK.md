@@ -59,7 +59,7 @@
 
 ### Tasks
 
-* [ ] Initialize Tauri app
+* [x] Initialize Tauri app
 * [ ] Configure Rust backend
 * [ ] Configure React frontend
 * [ ] Configure IPC communication
