@@ -123,16 +123,16 @@
 
 ### Tasks
 
-* [ ] Build button components
-* [ ] Build input components
-* [ ] Build modal system
-* [ ] Build toast notifications
-* [ ] Build sidebar navigation
-* [ ] Build dropdown system
-* [ ] Build loading indicators
-* [ ] Build card components
-* [ ] Build table system
-* [ ] Build tabs system
+* [x] Build button components
+* [x] Build input components
+* [x] Build modal system
+* [x] Build toast notifications
+* [x] Build sidebar navigation
+* [x] Build dropdown system
+* [x] Build loading indicators
+* [x] Build card components
+* [x] Build table system
+* [x] Build tabs system
 
 ### Deliverables
 

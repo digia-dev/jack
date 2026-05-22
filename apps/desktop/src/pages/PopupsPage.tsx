@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import {
-  MessageSquare, AlertTriangle, Check, Loader2, RefreshCw, Download, Coins, Terminal, Shield
+  MessageSquare, AlertTriangle, Check, Loader2,
+  RefreshCw, Download, Coins, Terminal, Shield
 } from "lucide-react";
 import { toast, ToastContainer } from "../components/Toast";
 import { Modal } from "../components/Modal";
@@ -18,7 +19,7 @@ export default function PopupsPage() {
   const [deleteLocalData, setDeleteLocalData] = useState(false);
 
   // Loading animation simulation state
-  const loadingPercent = 68;
+  const [loadingPercent] = useState(68);
 
   const triggerToast = (type: "success" | "info" | "warning" | "error") => {
     if (type === "success") {
