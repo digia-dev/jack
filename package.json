@@ -1,0 +1,14 @@
+{
+  "name": "jack-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "JACK - AI Desktop Productivity Assistant",
+  "scripts": {
+    "dev:backend": "pnpm --filter jack-backend dev",
+    "dev:desktop": "pnpm --filter jack-desktop dev",
+    "build:desktop": "pnpm --filter jack-desktop build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0"
+  }
+}
